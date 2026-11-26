@@ -16,7 +16,7 @@ $students = $stmt->fetchAll();
 <!DOCTYPE html>
 <html>
 <head>
-    <title>Students</title>
+    <title>STUDENTS</title>
 </head>
 <body>
 
