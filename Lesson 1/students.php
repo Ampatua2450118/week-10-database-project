@@ -20,7 +20,11 @@ $students = $stmt->fetchAll();
 </head>
 <body>
 
+<<<<<<< HEAD
 <h2>My Student Database</h2>
+=======
+<h2>Student Management System</h2>
+>>>>>>> feature-x
 <a href="add-student.php">Add Student</a>
 
 <form method="GET">
