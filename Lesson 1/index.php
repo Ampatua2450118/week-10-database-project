@@ -17,7 +17,7 @@ $users = $stmt->fetchAll();
 </head>
 <body>
 
-    <h1>User List</h1>
+    <h1>USER LISTS</h1>
 
     <?php foreach ($users as $user): ?>
 
