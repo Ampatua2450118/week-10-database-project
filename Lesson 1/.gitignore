@@ -1,0 +1,14 @@
+
+# Database configuration (may contain passwords)
+config.php
+
+# Environment files
+.env
+
+# Temporary files
+*.log
+*.tmp
+
+# Generated files
+.DS_Store
+Thumbs.db
