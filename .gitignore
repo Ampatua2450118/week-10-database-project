@@ -1,0 +1,18 @@
+# Sensitive configuration
+config.local.php
+.env
+
+# Dependencies
+/vendor/
+node_modules/
+
+# Temporary files
+*.log
+*.tmp
+
+# Operating system
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
